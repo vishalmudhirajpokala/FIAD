@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,Date,Total_Sales
+101,Laptop,Electronics,2,50000.0,2026-01-01,100000.0
+102,Mobile,Electronics,3,20000.0,2026-01-02,60000.0
+103,Tablet,Electronics,1,15000.0,2026-01-03,15000.0
+104,Laptop,Electronics,2,50000.0,2026-01-04,100000.0
+105,Mobile,Electronics,2,20000.0,2026-01-05,40000.0
+106,Tablet,Electronics,4,15000.0,2026-01-06,60000.0
+107,Laptop,Electronics,2,50000.0,2026-01-07,100000.0
+108,Mobile,Electronics,3,35000.0,2026-01-08,105000.0
+109,Tablet,Electronics,1,15000.0,2026-01-09,15000.0
+110,Laptop,Electronics,2,50000.0,2026-01-10,100000.0
